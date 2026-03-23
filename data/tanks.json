@@ -1,0 +1,477 @@
+[
+  {
+    "id": "tk-001",
+    "client_id": "cl-001",
+    "name": "Grand Lobby Reef Display",
+    "location": "Main lobby, east wall",
+    "size_gallons": 500,
+    "type": "reef",
+    "species": [
+      { "species_id": "sp-002", "quantity": 12 },
+      { "species_id": "sp-009", "quantity": 3 },
+      { "species_id": "sp-011", "quantity": 4 },
+      { "species_id": "sp-012", "quantity": 6 },
+      { "species_id": "sp-022", "quantity": 8 }
+    ],
+    "last_cleaned": "2026-03-18",
+    "next_cleaning": "2026-03-25",
+    "water_params": {
+      "pH": 8.2,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 5,
+      "temperature_f": 77.4,
+      "salinity_ppt": 35.0
+    }
+  },
+  {
+    "id": "tk-002",
+    "client_id": "cl-001",
+    "name": "Pool Bar Saltwater Column",
+    "location": "Poolside bar, center column tank",
+    "size_gallons": 150,
+    "type": "saltwater",
+    "species": [
+      { "species_id": "sp-002", "quantity": 6 },
+      { "species_id": "sp-014", "quantity": 2 },
+      { "species_id": "sp-016", "quantity": 3 }
+    ],
+    "last_cleaned": "2026-03-16",
+    "next_cleaning": "2026-03-23",
+    "water_params": {
+      "pH": 8.1,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 8,
+      "temperature_f": 78.2,
+      "salinity_ppt": 34.5
+    }
+  },
+  {
+    "id": "tk-003",
+    "client_id": "cl-002",
+    "name": "Waiting Room Zen Tank",
+    "location": "Patient waiting area",
+    "size_gallons": 55,
+    "type": "freshwater",
+    "species": [
+      { "species_id": "sp-001", "quantity": 15 },
+      { "species_id": "sp-010", "quantity": 12 },
+      { "species_id": "sp-017", "quantity": 20 }
+    ],
+    "last_cleaned": "2026-03-19",
+    "next_cleaning": "2026-03-26",
+    "water_params": {
+      "pH": 6.8,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 10,
+      "temperature_f": 76.0,
+      "salinity_ppt": null
+    }
+  },
+  {
+    "id": "tk-004",
+    "client_id": "cl-003",
+    "name": "Entrance Display (NOT THE MENU)",
+    "location": "Restaurant entrance foyer",
+    "size_gallons": 200,
+    "type": "saltwater",
+    "species": [
+      { "species_id": "sp-002", "quantity": 8 },
+      { "species_id": "sp-009", "quantity": 2 },
+      { "species_id": "sp-011", "quantity": 3 },
+      { "species_id": "sp-022", "quantity": 5 }
+    ],
+    "last_cleaned": "2026-03-17",
+    "next_cleaning": "2026-03-24",
+    "water_params": {
+      "pH": 8.2,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 7,
+      "temperature_f": 77.0,
+      "salinity_ppt": 34.8
+    }
+  },
+  {
+    "id": "tk-005",
+    "client_id": "cl-003",
+    "name": "Sushi Bar Back Wall",
+    "location": "Behind the sushi bar counter",
+    "size_gallons": 120,
+    "type": "saltwater",
+    "species": [
+      { "species_id": "sp-012", "quantity": 6 },
+      { "species_id": "sp-014", "quantity": 2 },
+      { "species_id": "sp-016", "quantity": 4 }
+    ],
+    "last_cleaned": "2026-03-17",
+    "next_cleaning": "2026-03-24",
+    "water_params": {
+      "pH": 8.1,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 6,
+      "temperature_f": 77.5,
+      "salinity_ppt": 35.0
+    }
+  },
+  {
+    "id": "tk-006",
+    "client_id": "cl-004",
+    "name": "The Chairman's Tank",
+    "location": "Private office / trophy room",
+    "size_gallons": 400,
+    "type": "freshwater",
+    "species": [
+      { "species_id": "sp-006", "quantity": 1 },
+      { "species_id": "sp-007", "quantity": 6 },
+      { "species_id": "sp-019", "quantity": 2 }
+    ],
+    "last_cleaned": "2026-03-20",
+    "next_cleaning": "2026-03-27",
+    "water_params": {
+      "pH": 6.5,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 8,
+      "temperature_f": 82.0,
+      "salinity_ppt": null
+    }
+  },
+  {
+    "id": "tk-007",
+    "client_id": "cl-004",
+    "name": "Infinity Pool Reef Wall",
+    "location": "Outdoor patio, built into pool wall",
+    "size_gallons": 800,
+    "type": "reef",
+    "species": [
+      { "species_id": "sp-002", "quantity": 20 },
+      { "species_id": "sp-005", "quantity": 4 },
+      { "species_id": "sp-009", "quantity": 5 },
+      { "species_id": "sp-011", "quantity": 6 },
+      { "species_id": "sp-018", "quantity": 2 },
+      { "species_id": "sp-020", "quantity": 3 }
+    ],
+    "last_cleaned": "2026-03-20",
+    "next_cleaning": "2026-03-27",
+    "water_params": {
+      "pH": 8.3,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 3,
+      "temperature_f": 77.8,
+      "salinity_ppt": 35.2
+    }
+  },
+  {
+    "id": "tk-008",
+    "client_id": "cl-005",
+    "name": "Grand Ballroom Showpiece",
+    "location": "Ballroom entrance, freestanding column",
+    "size_gallons": 300,
+    "type": "saltwater",
+    "species": [
+      { "species_id": "sp-002", "quantity": 10 },
+      { "species_id": "sp-009", "quantity": 2 },
+      { "species_id": "sp-011", "quantity": 4 },
+      { "species_id": "sp-014", "quantity": 3 },
+      { "species_id": "sp-022", "quantity": 6 }
+    ],
+    "last_cleaned": "2026-03-18",
+    "next_cleaning": "2026-03-25",
+    "water_params": {
+      "pH": 8.2,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 35,
+      "temperature_f": 78.0,
+      "salinity_ppt": 34.6
+    }
+  },
+  {
+    "id": "tk-009",
+    "client_id": "cl-006",
+    "name": "Lobby Mood Wall",
+    "location": "Main lobby, behind reception",
+    "size_gallons": 250,
+    "type": "reef",
+    "species": [
+      { "species_id": "sp-002", "quantity": 8 },
+      { "species_id": "sp-005", "quantity": 2 },
+      { "species_id": "sp-012", "quantity": 5 },
+      { "species_id": "sp-020", "quantity": 2 }
+    ],
+    "last_cleaned": "2026-03-19",
+    "next_cleaning": "2026-03-26",
+    "water_params": {
+      "pH": 8.2,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 4,
+      "temperature_f": 77.2,
+      "salinity_ppt": 35.0
+    }
+  },
+  {
+    "id": "tk-010",
+    "client_id": "cl-007",
+    "name": "The Debug Tank",
+    "location": "Open office, next to the snack wall",
+    "size_gallons": 75,
+    "type": "freshwater",
+    "species": [
+      { "species_id": "sp-003", "quantity": 1 },
+      { "species_id": "sp-001", "quantity": 20 },
+      { "species_id": "sp-015", "quantity": 12 },
+      { "species_id": "sp-025", "quantity": 3 }
+    ],
+    "last_cleaned": "2026-03-18",
+    "next_cleaning": "2026-03-25",
+    "water_params": {
+      "pH": 7.0,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 12,
+      "temperature_f": 76.5,
+      "salinity_ppt": null
+    }
+  },
+  {
+    "id": "tk-011",
+    "client_id": "cl-008",
+    "name": "Main Atrium Rainbow Tank",
+    "location": "Children's wing atrium",
+    "size_gallons": 200,
+    "type": "freshwater",
+    "species": [
+      { "species_id": "sp-001", "quantity": 30 },
+      { "species_id": "sp-010", "quantity": 25 },
+      { "species_id": "sp-021", "quantity": 20 },
+      { "species_id": "sp-004", "quantity": 6 },
+      { "species_id": "sp-025", "quantity": 4 }
+    ],
+    "last_cleaned": "2026-03-20",
+    "next_cleaning": "2026-03-27",
+    "water_params": {
+      "pH": 6.9,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 8,
+      "temperature_f": 76.8,
+      "salinity_ppt": null
+    }
+  },
+  {
+    "id": "tk-012",
+    "client_id": "cl-008",
+    "name": "Waiting Room Bubbles",
+    "location": "ER waiting room",
+    "size_gallons": 80,
+    "type": "freshwater",
+    "species": [
+      { "species_id": "sp-021", "quantity": 15 },
+      { "species_id": "sp-001", "quantity": 15 },
+      { "species_id": "sp-017", "quantity": 25 }
+    ],
+    "last_cleaned": "2026-03-20",
+    "next_cleaning": "2026-03-27",
+    "water_params": {
+      "pH": 7.0,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 6,
+      "temperature_f": 76.2,
+      "salinity_ppt": null
+    }
+  },
+  {
+    "id": "tk-013",
+    "client_id": "cl-009",
+    "name": "Styling Station Accent Tank",
+    "location": "Main salon floor, between stations 3 and 4",
+    "size_gallons": 40,
+    "type": "freshwater",
+    "species": [
+      { "species_id": "sp-003", "quantity": 3 },
+      { "species_id": "sp-013", "quantity": 4 },
+      { "species_id": "sp-017", "quantity": 15 }
+    ],
+    "last_cleaned": "2026-03-16",
+    "next_cleaning": "2026-03-23",
+    "water_params": {
+      "pH": 7.2,
+      "ammonia_ppm": 0.1,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 18,
+      "temperature_f": 78.0,
+      "salinity_ppt": null
+    }
+  },
+  {
+    "id": "tk-014",
+    "client_id": "cl-010",
+    "name": "Common Room Community Tank",
+    "location": "Main common room, south wall",
+    "size_gallons": 100,
+    "type": "freshwater",
+    "species": [
+      { "species_id": "sp-004", "quantity": 4 },
+      { "species_id": "sp-021", "quantity": 12 },
+      { "species_id": "sp-001", "quantity": 20 },
+      { "species_id": "sp-025", "quantity": 3 }
+    ],
+    "last_cleaned": "2026-03-17",
+    "next_cleaning": "2026-03-24",
+    "water_params": {
+      "pH": 7.0,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 14,
+      "temperature_f": 76.4,
+      "salinity_ppt": null
+    }
+  },
+  {
+    "id": "tk-015",
+    "client_id": "cl-010",
+    "name": "Dining Hall Divider Tank",
+    "location": "Dining hall, room divider between sections",
+    "size_gallons": 65,
+    "type": "freshwater",
+    "species": [
+      { "species_id": "sp-010", "quantity": 15 },
+      { "species_id": "sp-015", "quantity": 10 },
+      { "species_id": "sp-013", "quantity": 4 }
+    ],
+    "last_cleaned": "2026-03-17",
+    "next_cleaning": "2026-03-24",
+    "water_params": {
+      "pH": 6.8,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 11,
+      "temperature_f": 76.0,
+      "salinity_ppt": null
+    }
+  },
+  {
+    "id": "tk-016",
+    "client_id": "cl-011",
+    "name": "VIP Lounge Floor Tank",
+    "location": "VIP area, glass floor panel",
+    "size_gallons": 350,
+    "type": "saltwater",
+    "species": [
+      { "species_id": "sp-002", "quantity": 10 },
+      { "species_id": "sp-009", "quantity": 3 },
+      { "species_id": "sp-014", "quantity": 2 },
+      { "species_id": "sp-020", "quantity": 2 }
+    ],
+    "last_cleaned": "2026-03-15",
+    "next_cleaning": "2026-03-22",
+    "water_params": {
+      "pH": 8.0,
+      "ammonia_ppm": 0.1,
+      "nitrite_ppm": 0.05,
+      "nitrate_ppm": 22,
+      "temperature_f": 79.5,
+      "salinity_ppt": 34.2
+    }
+  },
+  {
+    "id": "tk-017",
+    "client_id": "cl-011",
+    "name": "DJ Booth Brackish Display",
+    "location": "Behind the DJ booth, backlit",
+    "size_gallons": 90,
+    "type": "brackish",
+    "species": [
+      { "species_id": "sp-023", "quantity": 4 },
+      { "species_id": "sp-024", "quantity": 3 }
+    ],
+    "last_cleaned": "2026-03-15",
+    "next_cleaning": "2026-03-22",
+    "water_params": {
+      "pH": 7.8,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 15,
+      "temperature_f": 78.0,
+      "salinity_ppt": 12.0
+    }
+  },
+  {
+    "id": "tk-018",
+    "client_id": "cl-012",
+    "name": "The Dominance Reef",
+    "location": "Main conference room, east wall",
+    "size_gallons": 300,
+    "type": "reef",
+    "species": [
+      { "species_id": "sp-002", "quantity": 8 },
+      { "species_id": "sp-009", "quantity": 2 },
+      { "species_id": "sp-011", "quantity": 3 },
+      { "species_id": "sp-014", "quantity": 2 },
+      { "species_id": "sp-022", "quantity": 5 }
+    ],
+    "last_cleaned": "2026-03-19",
+    "next_cleaning": "2026-03-26",
+    "water_params": {
+      "pH": 8.2,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 5,
+      "temperature_f": 77.0,
+      "salinity_ppt": 35.0
+    }
+  },
+  {
+    "id": "tk-019",
+    "client_id": "cl-004",
+    "name": "Guest Suite Nano Reef",
+    "location": "Guest bedroom, bedside built-in",
+    "size_gallons": 30,
+    "type": "reef",
+    "species": [
+      { "species_id": "sp-002", "quantity": 2 },
+      { "species_id": "sp-012", "quantity": 2 },
+      { "species_id": "sp-022", "quantity": 2 }
+    ],
+    "last_cleaned": "2026-03-20",
+    "next_cleaning": "2026-03-27",
+    "water_params": {
+      "pH": 8.2,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 4,
+      "temperature_f": 77.0,
+      "salinity_ppt": 35.0
+    }
+  },
+  {
+    "id": "tk-020",
+    "client_id": "cl-005",
+    "name": "Pro Shop Window Tank",
+    "location": "Golf pro shop, front window display",
+    "size_gallons": 60,
+    "type": "freshwater",
+    "species": [
+      { "species_id": "sp-004", "quantity": 4 },
+      { "species_id": "sp-008", "quantity": 1 },
+      { "species_id": "sp-025", "quantity": 3 }
+    ],
+    "last_cleaned": "2026-03-18",
+    "next_cleaning": "2026-03-25",
+    "water_params": {
+      "pH": 7.2,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 10,
+      "temperature_f": 78.5,
+      "salinity_ppt": null
+    }
+  }
+]

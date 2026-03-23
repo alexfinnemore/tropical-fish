@@ -1,0 +1,302 @@
+[
+  {
+    "id": "del-2026-03-16-001",
+    "driver_id": "tm-001",
+    "date": "2026-03-16",
+    "day_of_week": "Monday",
+    "vehicle_id": "vh-001",
+    "status": "completed",
+    "departure_time": "07:30",
+    "return_time": "13:15",
+    "stops": [
+      {
+        "stop_number": 1,
+        "client_id": "cl-001",
+        "client_name": "Fontainebleau Miami Beach",
+        "tank_id": "tk-001",
+        "estimated_arrival": "08:15",
+        "actual_arrival": "08:10",
+        "fish_items": [
+          { "species_id": "sp-002", "quantity": 4, "bag_temp_f": 77.5 },
+          { "species_id": "sp-022", "quantity": 3, "bag_temp_f": 77.8 }
+        ],
+        "signature": "Roberto Fuentes (Facilities Director)",
+        "mortality_count": 0,
+        "notes": "Smooth delivery. Roberto had fresh coffee waiting. Acclimation went perfectly. All fish swimming within 20 minutes."
+      },
+      {
+        "stop_number": 2,
+        "client_id": "cl-005",
+        "client_name": "Coral Gables Country Club",
+        "tank_id": "tk-008",
+        "estimated_arrival": "09:30",
+        "actual_arrival": "09:45",
+        "fish_items": [
+          { "species_id": "sp-011", "quantity": 2, "bag_temp_f": 77.0 },
+          { "species_id": "sp-014", "quantity": 1, "bag_temp_f": 77.2 }
+        ],
+        "signature": "Margaret Holloway (Club Manager)",
+        "mortality_count": 0,
+        "notes": "Slight delay — I-95 construction detour through Coral Gables side streets. Margaret inspected each fish personally. She approved."
+      },
+      {
+        "stop_number": 3,
+        "client_id": "cl-012",
+        "client_name": "Perez, Gutierrez & Vance LLP",
+        "tank_id": "tk-018",
+        "estimated_arrival": "11:00",
+        "actual_arrival": "11:05",
+        "fish_items": [
+          { "species_id": "sp-009", "quantity": 1, "bag_temp_f": 77.0 },
+          { "species_id": "sp-002", "quantity": 3, "bag_temp_f": 77.3 }
+        ],
+        "signature": "Valentina Perez (Senior Partner)",
+        "mortality_count": 0,
+        "notes": "Partner Perez watched the entire acclimation process. She asked if the Blue Tang was 'aggressive enough for a law firm.' I said yes."
+      }
+    ]
+  },
+  {
+    "id": "del-2026-03-17-001",
+    "driver_id": "tm-002",
+    "date": "2026-03-17",
+    "day_of_week": "Tuesday",
+    "vehicle_id": "vh-002",
+    "status": "completed",
+    "departure_time": "07:00",
+    "return_time": "14:30",
+    "stops": [
+      {
+        "stop_number": 1,
+        "client_id": "cl-004",
+        "client_name": "The Castellano Estate",
+        "tank_id": "tk-006",
+        "estimated_arrival": "08:00",
+        "actual_arrival": "08:05",
+        "fish_items": [
+          { "species_id": "sp-007", "quantity": 2, "bag_temp_f": 83.0 }
+        ],
+        "signature": "Viktor Castellano (Owner)",
+        "mortality_count": 0,
+        "notes": "Mr. Castellano personally greeted us at the gate. Discus acclimation took extra time per his request — he wanted to 'introduce them to Chairman Mao properly.' The Arowana did seem to notice. Tipped $200 cash."
+      },
+      {
+        "stop_number": 2,
+        "client_id": "cl-008",
+        "client_name": "Nicklaus Children's Hospital",
+        "tank_id": "tk-011",
+        "estimated_arrival": "10:00",
+        "actual_arrival": "09:50",
+        "fish_items": [
+          { "species_id": "sp-021", "quantity": 10, "bag_temp_f": 76.5 },
+          { "species_id": "sp-001", "quantity": 15, "bag_temp_f": 76.2 },
+          { "species_id": "sp-004", "quantity": 2, "bag_temp_f": 76.8 }
+        ],
+        "signature": "Nurse Janet Okonkwo (Pediatric Wing)",
+        "mortality_count": 0,
+        "notes": "The kids crowded around to watch the new fish go in. One girl named all 10 guppies on the spot. Her favorite is 'Sparkle Commander.' Best delivery of the week."
+      },
+      {
+        "stop_number": 3,
+        "client_id": "cl-010",
+        "client_name": "Sunset Palms Retirement Community",
+        "tank_id": "tk-014",
+        "estimated_arrival": "12:00",
+        "actual_arrival": "12:20",
+        "fish_items": [
+          { "species_id": "sp-004", "quantity": 2, "bag_temp_f": 76.0 },
+          { "species_id": "sp-025", "quantity": 2, "bag_temp_f": 76.3 }
+        ],
+        "signature": "Helen Marsh (Activities Director)",
+        "mortality_count": 0,
+        "notes": "Residents already had names picked out. The new Angelfish are 'Frank Sinatra' and 'Dean Martin.' The Electric Blue Acaras are 'Sky' and 'Ocean.' Noted in tank log."
+      }
+    ]
+  },
+  {
+    "id": "del-2026-03-18-001",
+    "driver_id": "tm-003",
+    "date": "2026-03-18",
+    "day_of_week": "Wednesday",
+    "vehicle_id": "vh-003",
+    "status": "completed",
+    "departure_time": "07:45",
+    "return_time": "14:00",
+    "stops": [
+      {
+        "stop_number": 1,
+        "client_id": "cl-003",
+        "client_name": "Sakana Omakase",
+        "tank_id": "tk-004",
+        "estimated_arrival": "08:30",
+        "actual_arrival": "08:25",
+        "fish_items": [
+          { "species_id": "sp-002", "quantity": 3, "bag_temp_f": 77.0 },
+          { "species_id": "sp-022", "quantity": 2, "bag_temp_f": 77.2 }
+        ],
+        "signature": "Chef Kenji Yamamoto (Owner/Head Chef)",
+        "mortality_count": 0,
+        "notes": "Chef Kenji reminded me (again) that the display tank fish are not on the menu. I told him we have it in the contract. He laughed. I think he was joking. I hope he was joking."
+      },
+      {
+        "stop_number": 2,
+        "client_id": "cl-011",
+        "client_name": "Club Abyssal",
+        "tank_id": "tk-016",
+        "estimated_arrival": "09:45",
+        "actual_arrival": "10:00",
+        "fish_items": [
+          { "species_id": "sp-002", "quantity": 4, "bag_temp_f": 76.5 },
+          { "species_id": "sp-020", "quantity": 1, "bag_temp_f": 76.8 }
+        ],
+        "signature": "DJ Aqua (Real name: Derek Simmons, Night Manager)",
+        "mortality_count": 1,
+        "notes": "ISSUE: One Clownfish DOA. Bag temp had dropped to 73.2F — the Fin Wagon's Sensitive Species compartment was reading 2 degrees low. Swapped the fish from backup stock. Filed temperature incident report TIR-2026-031. Need to get compartment 2 thermostat recalibrated ASAP. Derek did not notice. Remaining fish acclimated fine."
+      },
+      {
+        "stop_number": 3,
+        "client_id": "cl-006",
+        "client_name": "W South Beach",
+        "tank_id": "tk-009",
+        "estimated_arrival": "11:30",
+        "actual_arrival": "11:35",
+        "fish_items": [
+          { "species_id": "sp-012", "quantity": 3, "bag_temp_f": 77.0 },
+          { "species_id": "sp-005", "quantity": 1, "bag_temp_f": 77.5 }
+        ],
+        "signature": "Chase Whitmore (Front Desk Manager)",
+        "mortality_count": 0,
+        "notes": "Mandarin Dragonet delivery — high-value specimen. Extra careful acclimation over 45 minutes. Chase took photos for the hotel's social media. Fish looks stunning in the reef."
+      }
+    ]
+  },
+  {
+    "id": "del-2026-03-19-001",
+    "driver_id": "tm-001",
+    "date": "2026-03-19",
+    "day_of_week": "Thursday",
+    "vehicle_id": "vh-001",
+    "status": "completed",
+    "departure_time": "08:00",
+    "return_time": "12:45",
+    "stops": [
+      {
+        "stop_number": 1,
+        "client_id": "cl-007",
+        "client_name": "AquaByte Labs",
+        "tank_id": "tk-010",
+        "estimated_arrival": "08:45",
+        "actual_arrival": "08:40",
+        "fish_items": [
+          { "species_id": "sp-015", "quantity": 6, "bag_temp_f": 76.0 },
+          { "species_id": "sp-001", "quantity": 10, "bag_temp_f": 76.2 }
+        ],
+        "signature": "Kai Nakamura (CTO / 'Chief Tank Officer')",
+        "mortality_count": 0,
+        "notes": "Kai already had names ready: the Rummy-Noses are 'Rust,' 'Go,' 'Swift,' 'Kotlin,' 'Haskell,' and 'COBOL.' COBOL is apparently the slow one. The Neon Tetras are collectively 'The Array.'"
+      },
+      {
+        "stop_number": 2,
+        "client_id": "cl-002",
+        "client_name": "Dr. Rivera's Dental Arts",
+        "tank_id": "tk-003",
+        "estimated_arrival": "10:00",
+        "actual_arrival": "10:10",
+        "fish_items": [
+          { "species_id": "sp-017", "quantity": 10, "bag_temp_f": 75.5 },
+          { "species_id": "sp-001", "quantity": 8, "bag_temp_f": 75.8 }
+        ],
+        "signature": "Maria Rivera DDS (Owner)",
+        "mortality_count": 0,
+        "notes": "Dr. Rivera asked if we sell the cherry shrimp separately for home tanks. Gave her Ryan's card. Potential new private client."
+      },
+      {
+        "stop_number": 3,
+        "client_id": "cl-009",
+        "client_name": "Luxe Hair Atelier",
+        "tank_id": "tk-013",
+        "estimated_arrival": "11:15",
+        "actual_arrival": "11:20",
+        "fish_items": [
+          { "species_id": "sp-013", "quantity": 2, "bag_temp_f": 78.5 },
+          { "species_id": "sp-003", "quantity": 1, "bag_temp_f": 78.2 }
+        ],
+        "signature": "Isabella Cruz (Salon Owner)",
+        "mortality_count": 0,
+        "notes": "Isabella brought up the jellyfish idea again. Smiled and said Daniela would follow up. Texted Daniela immediately. The new German Blue Rams look great under the salon lighting though — she admitted they're beautiful. Small win."
+      }
+    ]
+  },
+  {
+    "id": "del-2026-03-20-001",
+    "driver_id": "tm-002",
+    "date": "2026-03-20",
+    "day_of_week": "Friday",
+    "vehicle_id": "vh-002",
+    "status": "completed",
+    "departure_time": "07:15",
+    "return_time": "15:00",
+    "stops": [
+      {
+        "stop_number": 1,
+        "client_id": "cl-004",
+        "client_name": "The Castellano Estate",
+        "tank_id": "tk-007",
+        "estimated_arrival": "08:00",
+        "actual_arrival": "08:00",
+        "fish_items": [
+          { "species_id": "sp-018", "quantity": 1, "bag_temp_f": 77.0 },
+          { "species_id": "sp-005", "quantity": 2, "bag_temp_f": 77.3 }
+        ],
+        "signature": "Viktor Castellano (Owner)",
+        "mortality_count": 0,
+        "notes": "Moorish Idol delivery — $119.99 specimen, extremely delicate. Castellano watched every second of the 60-minute acclimation. The fish took to the reef wall immediately. Castellano was visibly emotional. He named it 'Picasso.' Tipped $500."
+      },
+      {
+        "stop_number": 2,
+        "client_id": "cl-001",
+        "client_name": "Fontainebleau Miami Beach",
+        "tank_id": "tk-002",
+        "estimated_arrival": "10:30",
+        "actual_arrival": "10:25",
+        "fish_items": [
+          { "species_id": "sp-016", "quantity": 2, "bag_temp_f": 77.5 },
+          { "species_id": "sp-002", "quantity": 3, "bag_temp_f": 77.8 }
+        ],
+        "signature": "Roberto Fuentes (Facilities Director)",
+        "mortality_count": 0,
+        "notes": "Pool bar restocking. Roberto mentioned they're planning a renovation in Q3 and want to upgrade the column tank to 250 gallons. Told Daniela — big upsell opportunity."
+      },
+      {
+        "stop_number": 3,
+        "client_id": "cl-008",
+        "client_name": "Nicklaus Children's Hospital",
+        "tank_id": "tk-012",
+        "estimated_arrival": "12:30",
+        "actual_arrival": "12:45",
+        "fish_items": [
+          { "species_id": "sp-021", "quantity": 8, "bag_temp_f": 76.0 },
+          { "species_id": "sp-017", "quantity": 15, "bag_temp_f": 75.8 }
+        ],
+        "signature": "Nurse Janet Okonkwo (Pediatric Wing)",
+        "mortality_count": 0,
+        "notes": "ER waiting room restock. Sparkle Commander's owner (patient Lily, room 312) was discharged yesterday — she left a thank-you card for the fish taped to the tank. We're framing it for the office."
+      },
+      {
+        "stop_number": 4,
+        "client_id": "cl-011",
+        "client_name": "Club Abyssal",
+        "tank_id": "tk-017",
+        "estimated_arrival": "14:00",
+        "actual_arrival": "14:15",
+        "fish_items": [
+          { "species_id": "sp-023", "quantity": 2, "bag_temp_f": 76.5 },
+          { "species_id": "sp-024", "quantity": 1, "bag_temp_f": 76.8 }
+        ],
+        "signature": "Derek Simmons (Night Manager)",
+        "mortality_count": 0,
+        "notes": "Brackish tank restock. Reminded Derek AGAIN about the bass speaker vibrations. He showed me they moved the subwoofer 3 feet further away. Progress? Marginal. Fish seem unbothered honestly."
+      }
+    ]
+  }
+]

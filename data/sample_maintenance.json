@@ -1,0 +1,269 @@
+[
+  {
+    "id": "mnt-2026-03-16-001",
+    "crew_member_id": "tm-004",
+    "crew_member_name": "Sofia Aquino",
+    "tank_id": "tk-001",
+    "client_name": "Fontainebleau Miami Beach",
+    "date": "2026-03-16",
+    "day_of_week": "Monday",
+    "tasks_performed": [
+      "full water test",
+      "glass cleaning (interior and exterior)",
+      "protein skimmer maintenance",
+      "coral health check",
+      "feeding (frozen mysis, reef pellets)",
+      "top-off freshwater reservoir check"
+    ],
+    "water_params_before": {
+      "pH": 8.2,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 8,
+      "temperature_f": 77.6,
+      "salinity_ppt": 35.2
+    },
+    "water_params_after": {
+      "pH": 8.2,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 5,
+      "temperature_f": 77.4,
+      "salinity_ppt": 35.0
+    },
+    "fish_health_notes": "All specimens active and feeding well. The Bangaii Cardinalfish are schooling tightly — beautiful display. One Clownfish has a minor scrape on its left flank, likely from the anemone. Monitoring but no treatment needed. Corals show excellent polyp extension.",
+    "replacements_needed": [],
+    "duration_minutes": 90,
+    "notes": "Roberto asked if we can add a second anemone. Told him I'd check compatibility with the current bioload. Lobby was busy with a convention check-in — worked around guest traffic."
+  },
+  {
+    "id": "mnt-2026-03-17-001",
+    "crew_member_id": "tm-005",
+    "crew_member_name": "Carlos Mendez",
+    "tank_id": "tk-010",
+    "client_name": "AquaByte Labs",
+    "date": "2026-03-17",
+    "day_of_week": "Tuesday",
+    "tasks_performed": [
+      "full water test",
+      "25% water change",
+      "gravel vacuum",
+      "filter media rinse",
+      "algae scrub on back glass",
+      "feeding (tropical flakes, bloodworms)"
+    ],
+    "water_params_before": {
+      "pH": 7.0,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 18,
+      "temperature_f": 76.8,
+      "salinity_ppt": null
+    },
+    "water_params_after": {
+      "pH": 7.0,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 12,
+      "temperature_f": 76.5,
+      "salinity_ppt": null
+    },
+    "fish_health_notes": "All fish healthy and active. 'Python' the Betta is displaying nicely — good color, no fin rot. The Rummy-Noses have bright red coloring indicating excellent water quality. Kai mentioned someone has been overfeeding — left a polite sign on the tank.",
+    "replacements_needed": [],
+    "duration_minutes": 45,
+    "notes": "The devs were running a standup meeting next to the tank. Tried to be quiet with the gravel vac. One engineer asked if the fish 'run on JavaScript.' I said 'more like C — close to the hardware.' They loved it."
+  },
+  {
+    "id": "mnt-2026-03-18-001",
+    "crew_member_id": "tm-004",
+    "crew_member_name": "Sofia Aquino",
+    "tank_id": "tk-008",
+    "client_name": "Coral Gables Country Club",
+    "date": "2026-03-18",
+    "day_of_week": "Wednesday",
+    "tasks_performed": [
+      "full water test",
+      "30% water change (URGENT)",
+      "filter cleaning",
+      "protein skimmer overhaul",
+      "glass cleaning",
+      "activated carbon replacement",
+      "feeding (marine pellets, frozen brine)"
+    ],
+    "water_params_before": {
+      "pH": 8.0,
+      "ammonia_ppm": 0.1,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 35,
+      "temperature_f": 78.5,
+      "salinity_ppt": 34.6
+    },
+    "water_params_after": {
+      "pH": 8.2,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 15,
+      "temperature_f": 78.0,
+      "salinity_ppt": 34.8
+    },
+    "fish_health_notes": "HIGH NITRATE ALERT. Found nitrates at 35 ppm — well above our 20 ppm threshold. Protein skimmer collection cup was overflowing and hadn't been emptied since last visit. Suspect someone on staff adjusted the skimmer flow. Performed emergency 30% water change. All fish appear stressed but healthy — no visible disease. Ammonia trace concerning, likely from skimmer failure. Will schedule follow-up visit in 3 days. Left detailed instructions for staff: DO NOT TOUCH THE SKIMMER.",
+    "replacements_needed": [],
+    "duration_minutes": 120,
+    "notes": "Called Daniela immediately about the nitrate spike. She's contacting Margaret Holloway to set up a meeting about staff tank interaction policy. This could have been a disaster if we'd waited another week. Country club events team needs training on what not to touch."
+  },
+  {
+    "id": "mnt-2026-03-19-001",
+    "crew_member_id": "tm-006",
+    "crew_member_name": "Priya Patel",
+    "tank_id": "tk-011",
+    "client_name": "Nicklaus Children's Hospital",
+    "date": "2026-03-19",
+    "day_of_week": "Thursday",
+    "tasks_performed": [
+      "full water test",
+      "20% water change",
+      "filter cleaning",
+      "glass cleaning",
+      "substrate vacuuming",
+      "plant trimming",
+      "feeding (tropical flakes, algae wafers)"
+    ],
+    "water_params_before": {
+      "pH": 7.0,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 12,
+      "temperature_f": 76.8,
+      "salinity_ppt": null
+    },
+    "water_params_after": {
+      "pH": 6.9,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 8,
+      "temperature_f": 76.8,
+      "salinity_ppt": null
+    },
+    "fish_health_notes": "All fish healthy and vibrant. The new guppies from Tuesday's delivery are settling in well — already schooling with the existing population. Angelfish pair appears to be establishing territory near the driftwood, which is normal. Cherry shrimp colony thriving — counted approximately 30+, up from original 20. Kids pressed against the glass the entire time I was working. Best audience ever.",
+    "replacements_needed": [],
+    "duration_minutes": 60,
+    "notes": "A young patient asked me 50 questions about fish. I gave her one of our Goldfish Express stickers. Nurse Okonkwo said tank time is part of some patients' therapy routines now. This account matters."
+  },
+  {
+    "id": "mnt-2026-03-19-002",
+    "crew_member_id": "tm-004",
+    "crew_member_name": "Sofia Aquino",
+    "tank_id": "tk-016",
+    "client_name": "Club Abyssal",
+    "date": "2026-03-19",
+    "day_of_week": "Thursday",
+    "tasks_performed": [
+      "full water test",
+      "25% water change",
+      "glass cleaning",
+      "protein skimmer service",
+      "ICH TREATMENT initiated",
+      "feeding (marine pellets, frozen mysis)",
+      "UV sterilizer check"
+    ],
+    "water_params_before": {
+      "pH": 8.0,
+      "ammonia_ppm": 0.1,
+      "nitrite_ppm": 0.05,
+      "nitrate_ppm": 22,
+      "temperature_f": 79.5,
+      "salinity_ppt": 34.2
+    },
+    "water_params_after": {
+      "pH": 8.1,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 14,
+      "temperature_f": 79.0,
+      "salinity_ppt": 34.5
+    },
+    "fish_health_notes": "ICH DETECTED. Found white spots on 2 of the Clownfish and 1 Powder Blue Tang. Classic Cryptocaryon irritans presentation. Initiated copper-free reef-safe treatment (Rally by Ruby Reef) since live rock is present. Raised temperature slightly to 79F to accelerate parasite lifecycle. The stress is almost certainly from the bass vibrations — I am now 100% confident the subwoofer proximity is causing chronic stress and immune suppression. Ammonia and nitrite traces confirm the biofilter is under strain. This tank is a ticking time bomb if the club doesn't address the noise issue.",
+    "replacements_needed": [
+      { "species_id": "sp-002", "quantity": 2, "reason": "Ich-affected, may not survive treatment — prepping replacements" },
+      { "species_id": "sp-020", "quantity": 1, "reason": "Powder Blue Tang showing advanced spots, guarded prognosis" }
+    ],
+    "duration_minutes": 105,
+    "notes": "Called Daniela. This is the 5th documented issue at Club Abyssal directly related to the speaker vibrations. Recommending we escalate to a formal written warning: either they move the subwoofer or we add a substantial risk surcharge. I'll do a follow-up visit Monday to check treatment progress. If the ich spreads, we may need to pull all fish for hospital tank quarantine."
+  },
+  {
+    "id": "mnt-2026-03-20-001",
+    "crew_member_id": "tm-007",
+    "crew_member_name": "Jerome Baptiste",
+    "tank_id": "tk-007",
+    "client_name": "The Castellano Estate",
+    "date": "2026-03-20",
+    "day_of_week": "Friday",
+    "tasks_performed": [
+      "full water test",
+      "in-tank dive cleaning (walls, overflows, returns)",
+      "coral fragging and repositioning",
+      "equipment inspection (pumps, heaters, skimmer)",
+      "glass cleaning (exterior)",
+      "feeding (frozen mysis, phytoplankton, reef pellets)"
+    ],
+    "water_params_before": {
+      "pH": 8.3,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 5,
+      "temperature_f": 77.8,
+      "salinity_ppt": 35.2
+    },
+    "water_params_after": {
+      "pH": 8.3,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 3,
+      "temperature_f": 77.8,
+      "salinity_ppt": 35.0
+    },
+    "fish_health_notes": "All specimens in outstanding condition. The new Moorish Idol ('Picasso') delivered this morning is already feeding — this is remarkable for day one. Mandarin Dragonets actively hunting copepods in the live rock. Blue Tangs schooling beautifully. Coral growth on the SPS colonies is exceeding expectations — fragged 3 Acropora colonies and repositioned to fill gaps on the upper rock shelf. This is the healthiest 800-gallon reef I've ever maintained.",
+    "replacements_needed": [],
+    "duration_minutes": 150,
+    "notes": "Full dive service. Mr. Castellano sat in his patio chair watching the entire 2.5 hours with espresso. He asked if I'd like to join him for lunch. I politely declined (company policy on client meals). He said 'Picasso is already his favorite.' This tank is a masterpiece. Sofia should see the SPS growth — sending her photos."
+  },
+  {
+    "id": "mnt-2026-03-20-002",
+    "crew_member_id": "tm-005",
+    "crew_member_name": "Carlos Mendez",
+    "tank_id": "tk-013",
+    "client_name": "Luxe Hair Atelier",
+    "date": "2026-03-20",
+    "day_of_week": "Friday",
+    "tasks_performed": [
+      "full water test",
+      "20% water change",
+      "filter cartridge replacement",
+      "glass cleaning",
+      "light timer adjustment",
+      "feeding (tropical micro pellets, frozen daphnia)"
+    ],
+    "water_params_before": {
+      "pH": 7.2,
+      "ammonia_ppm": 0.1,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 18,
+      "temperature_f": 78.0,
+      "salinity_ppt": null
+    },
+    "water_params_after": {
+      "pH": 7.0,
+      "ammonia_ppm": 0.0,
+      "nitrite_ppm": 0.0,
+      "nitrate_ppm": 10,
+      "temperature_f": 77.5,
+      "salinity_ppt": null
+    },
+    "fish_health_notes": "Ammonia trace detected — likely from a clogged filter cartridge. Replaced immediately. Bettas are displaying well, fins in good condition. German Blue Rams coloring up nicely — these are the two from yesterday's delivery, already established territory. Cherry shrimp active and breeding. One Betta has slight fin clamping, possibly from the ammonia spike. Will monitor next visit.",
+    "replacements_needed": [
+      { "species_id": "sp-017", "quantity": 5, "reason": "Natural attrition — shrimp colony down from 15 to 10, topping up" }
+    ],
+    "duration_minutes": 40,
+    "notes": "Isabella was cutting a client's hair and yelled across the salon that she wants 'neon blue fish' for her birthday. I think she means Electric Blue Acaras. Told Daniela. Also: the ammonia issue is because the filter cartridge was overdue. Adjusted the replacement schedule to every 3 weeks instead of monthly for this small tank. Contract renewal conversation with Isabella needs to happen soon — she's still flirting with the jellyfish idea."
+  }
+]

@@ -1,0 +1,95 @@
+[
+  {
+    "id": "vh-001",
+    "name": "Neptune's Chariot",
+    "make": "Ford",
+    "model": "E-450 Custom Aquatic Transport",
+    "year": 2023,
+    "license_plate": "FISH-01",
+    "capacity_gallons": 200,
+    "compartments": [
+      {
+        "name": "Tropical Main",
+        "temperature_target_f": 78.0,
+        "current_temp_f": 77.8,
+        "capacity_gallons": 80
+      },
+      {
+        "name": "Coldwater / Acclimation",
+        "temperature_target_f": 72.0,
+        "current_temp_f": 72.3,
+        "capacity_gallons": 60
+      },
+      {
+        "name": "Premium Specimens",
+        "temperature_target_f": 80.0,
+        "current_temp_f": 79.9,
+        "capacity_gallons": 60
+      }
+    ],
+    "current_driver_id": "tm-001",
+    "last_maintenance": "2026-03-01",
+    "next_maintenance": "2026-04-01",
+    "mileage": 34210,
+    "status": "active",
+    "notes": "Flagship vehicle. Custom paint job with clownfish wrap. Clients love it. Marco refuses to let anyone else drive it."
+  },
+  {
+    "id": "vh-002",
+    "name": "The Coral Express",
+    "make": "Mercedes-Benz",
+    "model": "Sprinter 2500 Custom",
+    "year": 2024,
+    "license_plate": "FISH-02",
+    "capacity_gallons": 180,
+    "compartments": [
+      {
+        "name": "Saltwater Primary",
+        "temperature_target_f": 77.0,
+        "current_temp_f": 77.1,
+        "capacity_gallons": 90
+      },
+      {
+        "name": "Freshwater Primary",
+        "temperature_target_f": 76.0,
+        "current_temp_f": 76.2,
+        "capacity_gallons": 90
+      }
+    ],
+    "current_driver_id": "tm-002",
+    "last_maintenance": "2026-02-15",
+    "next_maintenance": "2026-03-28",
+    "mileage": 18450,
+    "status": "active",
+    "notes": "Newest vehicle. GPS tracking and real-time temperature monitoring via app. Luis keeps it spotless."
+  },
+  {
+    "id": "vh-003",
+    "name": "Fin Wagon",
+    "make": "Ford",
+    "model": "Transit 350 Custom",
+    "year": 2021,
+    "license_plate": "FISH-03",
+    "capacity_gallons": 150,
+    "compartments": [
+      {
+        "name": "General Transport",
+        "temperature_target_f": 77.0,
+        "current_temp_f": 76.8,
+        "capacity_gallons": 100
+      },
+      {
+        "name": "Sensitive Species",
+        "temperature_target_f": 80.0,
+        "current_temp_f": 80.1,
+        "capacity_gallons": 50
+      }
+    ],
+    "current_driver_id": "tm-003",
+    "last_maintenance": "2026-03-10",
+    "next_maintenance": "2026-04-10",
+    "mileage": 52780,
+    "status": "active",
+    "notes": "The workhorse. Highest mileage but runs like a champ. Ana added a bumper sticker that says 'Caution: Live Cargo (they bite).' Management approved it."
+  }
+]

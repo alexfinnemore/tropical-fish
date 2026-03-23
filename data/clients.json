@@ -1,0 +1,134 @@
+[
+  {
+    "id": "cl-001",
+    "name": "Fontainebleau Miami Beach",
+    "type": "hotel",
+    "address": "4441 Collins Ave, Miami Beach, FL 33140",
+    "tanks": ["tk-001", "tk-002"],
+    "account_manager": "daniela",
+    "monthly_spend": 4800.00,
+    "status": "vip",
+    "notes": "Our flagship account. The lobby reef tank is their crown jewel. GM personally inspects it every morning."
+  },
+  {
+    "id": "cl-002",
+    "name": "Dr. Rivera's Dental Arts",
+    "type": "medical",
+    "address": "2332 Galiano St, Coral Gables, FL 33134",
+    "tanks": ["tk-003"],
+    "account_manager": "daniela",
+    "monthly_spend": 450.00,
+    "status": "active",
+    "notes": "Calming freshwater tank in the waiting room. Dr. Rivera says patient anxiety dropped 40% after we installed it. We are not liable for that claim."
+  },
+  {
+    "id": "cl-003",
+    "name": "Sakana Omakase",
+    "type": "restaurant",
+    "address": "1625 Meridian Ave, Miami Beach, FL 33139",
+    "tanks": ["tk-004", "tk-005"],
+    "account_manager": "daniela",
+    "monthly_spend": 1200.00,
+    "status": "active",
+    "notes": "The display tank is 100% decorative. They SWEAR it is NOT the menu. We have this in writing."
+  },
+  {
+    "id": "cl-004",
+    "name": "The Castellano Estate",
+    "type": "private",
+    "address": "42 Star Island Dr, Miami Beach, FL 33139",
+    "tanks": ["tk-006", "tk-007"],
+    "account_manager": "daniela",
+    "monthly_spend": 6200.00,
+    "status": "vip",
+    "notes": "Billionaire tech founder Viktor Castellano. Has an Arowana he named 'Chairman Mao.' Insists on hand-fed bloodworms only. Tips extremely well."
+  },
+  {
+    "id": "cl-005",
+    "name": "Coral Gables Country Club",
+    "type": "private",
+    "address": "997 N Greenway Dr, Coral Gables, FL 33134",
+    "tanks": ["tk-008"],
+    "account_manager": "daniela",
+    "monthly_spend": 1800.00,
+    "status": "active",
+    "notes": "Grand ballroom saltwater display. Members complain if a single fish looks 'unhappy.' Their words."
+  },
+  {
+    "id": "cl-006",
+    "name": "W South Beach",
+    "type": "hotel",
+    "address": "2201 Collins Ave, Miami Beach, FL 33139",
+    "tanks": ["tk-009"],
+    "account_manager": "daniela",
+    "monthly_spend": 2400.00,
+    "status": "active",
+    "notes": "Sleek modern lobby tank. They want 'vibes' — their exact design brief was 'underwater Tulum.' We did our best."
+  },
+  {
+    "id": "cl-007",
+    "name": "AquaByte Labs",
+    "type": "office",
+    "address": "310 NW 26th St, Miami, FL 33127",
+    "tanks": ["tk-010"],
+    "account_manager": "daniela",
+    "monthly_spend": 650.00,
+    "status": "active",
+    "notes": "Wynwood tech startup. They named all the fish after programming languages. The Betta is called 'Python.' We do not intervene."
+  },
+  {
+    "id": "cl-008",
+    "name": "Nicklaus Children's Hospital — Aquatic Wing",
+    "type": "medical",
+    "address": "3100 SW 62nd Ave, Miami, FL 33155",
+    "tanks": ["tk-011", "tk-012"],
+    "account_manager": "daniela",
+    "monthly_spend": 1600.00,
+    "status": "vip",
+    "notes": "Pediatric hospital. Kids LOVE the tanks. We donate 10% of this account's revenue back to the hospital. Zero tolerance for any fish health issues here."
+  },
+  {
+    "id": "cl-009",
+    "name": "Luxe Hair Atelier",
+    "type": "private",
+    "address": "1110 Brickell Ave, Suite 430, Miami, FL 33131",
+    "tanks": ["tk-013"],
+    "account_manager": "daniela",
+    "monthly_spend": 550.00,
+    "status": "at-risk",
+    "notes": "Upscale salon in Brickell. Owner wants to switch to a 'jellyfish vibe' but we talked her into keeping tropical for now. Contract renewal coming up."
+  },
+  {
+    "id": "cl-010",
+    "name": "Sunset Palms Retirement Community",
+    "type": "private",
+    "address": "8500 SW 92nd St, Miami, FL 33156",
+    "tanks": ["tk-014", "tk-015"],
+    "account_manager": "daniela",
+    "monthly_spend": 900.00,
+    "status": "active",
+    "notes": "Two tanks: one in the common room, one in the dining hall. Residents have named every single fish and will notice if one is missing. Keep detailed notes."
+  },
+  {
+    "id": "cl-011",
+    "name": "Club Abyssal",
+    "type": "restaurant",
+    "address": "1235 Washington Ave, Miami Beach, FL 33139",
+    "tanks": ["tk-016", "tk-017"],
+    "account_manager": "daniela",
+    "monthly_spend": 2100.00,
+    "status": "at-risk",
+    "notes": "South Beach nightclub. The bass from the speakers rattles the tank lids. We've raised this issue 4 times. They keep saying they'll 'turn it down.' They will not."
+  },
+  {
+    "id": "cl-012",
+    "name": "Perez, Gutierrez & Vance LLP",
+    "type": "office",
+    "address": "200 S Biscayne Blvd, Suite 3200, Miami, FL 33131",
+    "tanks": ["tk-018"],
+    "account_manager": "daniela",
+    "monthly_spend": 1100.00,
+    "status": "active",
+    "notes": "Downtown law firm. Senior partner insists the tank 'projects dominance.' It's a 300-gallon saltwater reef in the conference room. He's not wrong."
+  }
+]

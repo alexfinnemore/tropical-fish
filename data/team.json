@@ -1,0 +1,105 @@
+{
+  "drivers": [
+    {
+      "id": "tm-001",
+      "name": "Marco Reyes",
+      "role": "lead_driver",
+      "phone": "305-555-0147",
+      "email": "marco.reyes@goldfishexpress.com",
+      "hire_date": "2021-03-15",
+      "vehicle_id": "vh-001",
+      "specialties": ["saltwater transport", "live coral handling", "route optimization"],
+      "notes": "Marco has never lost a fish in transit. He talks to them during delivery. It might be working."
+    },
+    {
+      "id": "tm-002",
+      "name": "Luis Batista",
+      "role": "driver",
+      "phone": "305-555-0239",
+      "email": "luis.batista@goldfishexpress.com",
+      "hire_date": "2022-08-01",
+      "vehicle_id": "vh-002",
+      "specialties": ["freshwater transport", "large specimen handling", "client relations"],
+      "notes": "Luis is the only driver Mr. Castellano allows on Star Island. Something about 'good energy for the Arowana.'"
+    },
+    {
+      "id": "tm-003",
+      "name": "Ana Torres",
+      "role": "driver",
+      "phone": "305-555-0382",
+      "email": "ana.torres@goldfishexpress.com",
+      "hire_date": "2023-11-12",
+      "vehicle_id": "vh-003",
+      "specialties": ["brackish species transport", "hospital/medical facility deliveries", "temperature-sensitive cargo"],
+      "notes": "Newest driver but a fast learner. Has a marine biology degree from FIU. Slightly overqualified."
+    }
+  ],
+  "crew": [
+    {
+      "id": "tm-004",
+      "name": "Sofia Aquino",
+      "role": "senior_technician",
+      "phone": "305-555-0455",
+      "email": "sofia.aquino@goldfishexpress.com",
+      "hire_date": "2019-06-01",
+      "specialties": ["reef tank maintenance", "disease diagnosis", "water chemistry", "coral propagation"],
+      "certifications": ["PADI Divemaster", "Marine Aquarist Society Level 3"],
+      "notes": "Sofia is our secret weapon. She can diagnose ich from across the room. Clients request her by name."
+    },
+    {
+      "id": "tm-005",
+      "name": "Carlos Mendez",
+      "role": "technician",
+      "phone": "305-555-0518",
+      "email": "carlos.mendez@goldfishexpress.com",
+      "hire_date": "2023-01-10",
+      "specialties": ["freshwater systems", "plumbing and filtration", "algae management"],
+      "certifications": [],
+      "notes": "Carlos can fix any filter ever made. He rebuilt the Fontainebleau's sump at 2 AM once. We owe him."
+    },
+    {
+      "id": "tm-006",
+      "name": "Priya Patel",
+      "role": "technician",
+      "phone": "305-555-0621",
+      "email": "priya.patel@goldfishexpress.com",
+      "hire_date": "2024-05-20",
+      "specialties": ["water testing", "fish health assessments", "client education"],
+      "certifications": ["Aquatic Veterinary Support Certificate"],
+      "notes": "Priya keeps the most detailed maintenance logs on the team. Also runs our Instagram. Somehow both are excellent."
+    },
+    {
+      "id": "tm-007",
+      "name": "Jerome Baptiste",
+      "role": "technician",
+      "phone": "305-555-0734",
+      "email": "jerome.baptiste@goldfishexpress.com",
+      "hire_date": "2024-09-02",
+      "specialties": ["large tank cleaning", "saltwater maintenance", "equipment installation"],
+      "certifications": [],
+      "notes": "Former commercial diver. The only crew member who can comfortably work inside the Castellano reef wall. Literally gets in the tank."
+    }
+  ],
+  "sales": [
+    {
+      "id": "tm-008",
+      "name": "Daniela Voss",
+      "role": "account_manager",
+      "phone": "305-555-0899",
+      "email": "daniela.voss@goldfishexpress.com",
+      "hire_date": "2020-02-14",
+      "specialties": ["VIP client management", "upselling", "contract negotiation", "crisis communication"],
+      "notes": "Daniela manages every account. She knows the name of every GM, office manager, and building security guard in our client list. Holiday gift game is unmatched."
+    },
+    {
+      "id": "tm-009",
+      "name": "Ryan Chen",
+      "role": "junior_account_manager",
+      "phone": "305-555-0942",
+      "email": "ryan.chen@goldfishexpress.com",
+      "hire_date": "2025-10-01",
+      "specialties": ["new client acquisition", "social media leads", "proposals and quotes"],
+      "notes": "Ryan is learning the ropes. Daniela is training him. He accidentally quoted a client $50 for a full reef install once. We caught it. He's getting better."
+    }
+  ]
+}
